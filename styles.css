@@ -2414,3 +2414,9 @@ textarea:focus-visible{
 .google-reviews-note{margin:0 0 30px;font-size:.92rem;color:#5f6b76}
 .reviews-head .google-rating-summary{margin-top:20px}
 .reviews-section .google-reviews-note{color:#dbe2e8}.reviews-section .google-reviews-note a{color:#e3c66f}.reviews-section .google-rating-link{color:#fff}
+
+/* Homepage hero: small jobs line */
+.home-small-jobs{margin:18px 0 0;color:#dbe2e8;font-size:1rem;line-height:1.7}
+.home-small-jobs strong{color:#e6c978}
+.home-small-jobs a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.home-small-jobs a:hover{color:#e6c978}
