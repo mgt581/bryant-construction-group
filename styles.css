@@ -2447,3 +2447,13 @@ textarea:focus-visible{
 .options-title{margin:34px 0 0;font-family:Georgia,'Times New Roman',serif;color:#0B2A4A}
 @media(max-width:1080px){.standards-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.standards-grid,.options-grid{grid-template-columns:1fr}}
+
+/* Urgent call-out page */
+.urgent-strip{background:#0B2A4A;color:#fff;padding:26px 0}
+.urgent-strip-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.urgent-strip strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.5rem;color:#e6c978}
+.urgent-strip span{color:#dbe2e8}
+.urgent-actions{display:flex;gap:12px;flex-wrap:wrap}
+.urgent-safety{border:2px solid #c9a75c;background:#fffaf0;padding:26px}
+.urgent-safety h2{margin-top:0}
+.urgent-safety a{font-weight:800}
