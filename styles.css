@@ -2399,7 +2399,8 @@ textarea:focus-visible{
 
 /* Desktop 3-column hero: keep the headline readable in its narrower column (Nov 2026) */
 @media(min-width:1081px){:is(.home-page, .site-page) .home-hero-grid{grid-template-columns:1.3fr .68fr .9fr}:is(.home-page, .site-page) .home-hero h1{font-size:clamp(2.9rem,4.1vw,4.6rem);line-height:1.02;letter-spacing:-.035em}:is(.home-page, .site-page) .home-hero-copy{align-self:start;padding:clamp(40px,7vh,80px) 8px 12px 0}}
-@media(min-width:1081px) and (max-width:1260px){.site-header .header-cta .btn-ghost{display:none}}
+@media(min-width:1081px){.site-header .header-cta .btn-ghost{display:none}}
+@media(min-width:1081px) and (max-width:1340px){.site-header .main-nav .nav-how{display:none}}
 
 /* Live Google reviews (google-reviews.js) */
 .google-rating-summary{margin:0 0 22px}
@@ -2420,3 +2421,15 @@ textarea:focus-visible{
 .home-small-jobs strong{color:#e6c978}
 .home-small-jobs a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .home-small-jobs a:hover{color:#e6c978}
+
+/* Homepage: one team, every trade */
+.home-one-team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.home-one-team-grid>div{background:#fff;border:1px solid #ddd2c1;padding:24px}
+.home-one-team-grid strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.2rem;color:#0B2A4A;margin-bottom:8px}
+.home-one-team-grid p{margin:0;line-height:1.6}
+.home-one-team-cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+@media(max-width:1080px){.home-one-team-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.home-one-team-grid{grid-template-columns:1fr}}
+.how-steps li{margin-bottom:14px;line-height:1.6}
+.home-footer-legal{padding:14px 0 4px;opacity:.8;font-size:.82rem;line-height:1.6}
+.home-footer-legal a{color:inherit;text-decoration:underline}
