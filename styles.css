@@ -2433,3 +2433,17 @@ textarea:focus-visible{
 .how-steps li{margin-bottom:14px;line-height:1.6}
 .home-footer-legal{padding:14px 0 4px;opacity:.8;font-size:.82rem;line-height:1.6}
 .home-footer-legal a{color:inherit;text-decoration:underline}
+
+/* Why choose us: standards + three options */
+.standards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.standards-grid>div{background:#fff;border:1px solid #ddd2c1;border-top:3px solid #c9a75c;padding:22px}
+.standards-grid strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;color:#0B2A4A;margin-bottom:8px}
+.standards-grid p{margin:0;line-height:1.6}
+.options-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.options-grid>div{background:#0B2A4A;color:#fff;padding:24px}
+.options-grid span{display:block;color:#e6c978;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.options-grid strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.3rem;margin-bottom:8px}
+.options-grid p{margin:0;line-height:1.6;color:#dbe2e8}
+.options-title{margin:34px 0 0;font-family:Georgia,'Times New Roman',serif;color:#0B2A4A}
+@media(max-width:1080px){.standards-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.standards-grid,.options-grid{grid-template-columns:1fr}}
