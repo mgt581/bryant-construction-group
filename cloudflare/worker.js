@@ -66,6 +66,17 @@ function fromEmail(env) {
   return clean(env.LEAD_FROM_EMAIL || DEFAULT_FROM_EMAIL, 320);
 }
 
+// Bots fill the hidden "website" field. Overseas spam uses a US-style ZIP code
+// (digits only) together with a non-UK phone number; both must match so a real
+// local customer who mistypes one field still gets through.
+function looksLikeSpamLead(lead, input) {
+  if (clean(input.website, 200)) return true;
+  const digitsOnlyPostcode = /^\d{4,6}(-\d{4})?$/.test(lead.postcode.replace(/\s+/g, ""));
+  const phoneDigits = lead.phone.replace(/\D/g, "");
+  const ukPhone = /^(0|44)\d{9,11}$/.test(phoneDigits);
+  return digitsOnlyPostcode && !ukPhone;
+}
+
 function validEmail(value) {
   return !value || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
@@ -415,6 +426,11 @@ export default {
 
     if (!lead.name || !lead.phone || !lead.service || !lead.message || !validEmail(lead.email)) {
       return json({ ok: false, message: "Please check the form fields" }, 400, origin);
+    }
+
+    // Spam: answer "ok" so bots don't retry, but don't store or email it.
+    if (looksLikeSpamLead(lead, input)) {
+      return json({ ok: true }, 200, origin);
     }
 
     if (!env.LEADS_DB) {
