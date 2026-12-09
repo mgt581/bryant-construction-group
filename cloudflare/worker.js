@@ -492,7 +492,8 @@ export default {
 
     const emailPayload = {
       from: fromEmail(env),
-      to: [env.LEAD_EMAIL || "ajbryantsleads@gmail.com"],
+      // A copy to LEAD_SMS_EMAIL becomes a text alert (Hiyelo turns it into an SMS).
+      to: [env.LEAD_EMAIL || "ajbryantsleads@gmail.com", ...(env.LEAD_SMS_EMAIL ? [env.LEAD_SMS_EMAIL] : [])],
       reply_to: lead.email || REPLY_EMAIL,
       subject,
       text
