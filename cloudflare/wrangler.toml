@@ -9,6 +9,7 @@ required = ["RESEND_API_KEY", "LEADS_EXPORT_TOKEN"]
 
 [vars]
 LEAD_EMAIL = "ajbryantsleads@gmail.com"
+LEAD_SMS_EMAIL = "sms@bryantgroupholdings.co.uk"
 LEAD_FROM_EMAIL = "Bryant Construction Group <info@bryantconstructiongroup.co.uk>"
 CLOUDFLARE_ACCESS_ENABLED = "true"
 CLOUDFLARE_ACCESS_TEAM_DOMAIN = "https://mrwhite.cloudflareaccess.com"
