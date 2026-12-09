@@ -164,7 +164,7 @@ Sent from bryantconstructiongroup.co.uk`;
     },
     {
       match: ["phone", "call", "number", "contact", "speak"],
-      text: `You can call Bryant Construction Group on ${phoneDisplay}, message on WhatsApp, or send a quote request through the contact page.`,
+      text: `You can call Bryant Construction Group on ${phoneDisplay} or 01202 161355, message on WhatsApp, or send a quote request through the contact page.`,
       actions: [
         { label: "Call now", href: phoneHref },
         { label: "WhatsApp", href: whatsappHref }
