@@ -2479,5 +2479,5 @@ textarea:focus-visible{
 
 /* Portrait photo heroes: show the whole photo width on the right on desktop */
 @media(min-width:1081px){
-  .site-page .service-hero.service-hero--photo-right{background:linear-gradient(90deg,#0B2A4A 0%,#0B2A4A 46%,rgba(11,42,74,.55) 60%,rgba(11,42,74,.12) 80%),var(--service-hero-image) right 30% / 56% auto no-repeat,#0B2A4A}
+  .site-page .service-hero.service-hero--photo-right{background:linear-gradient(90deg,#0B2A4A 0%,#0B2A4A 46%,rgba(11,42,74,.55) 60%,rgba(11,42,74,.12) 80%),var(--service-hero-image) right top / 56% auto no-repeat,#0B2A4A}
 }
