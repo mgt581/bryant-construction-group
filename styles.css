@@ -1264,7 +1264,7 @@ h4,
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(7, 18, 32, 0.86), rgba(7, 18, 32, 0.54) 48%, rgba(7, 18, 32, 0.24)),
-    var(--service-hero-image) center / cover no-repeat;
+    var(--service-hero-image) var(--service-hero-position,center) / cover no-repeat;
   border-top: 0;
   border-bottom: 1px solid rgba(16, 41, 69, 0.18);
 }
@@ -2212,7 +2212,7 @@ textarea:focus-visible{
     padding: var(--space-6) 0;
     background:
       linear-gradient(180deg, rgba(7, 18, 32, 0.82), rgba(7, 18, 32, 0.56)),
-      var(--service-hero-image) center / cover no-repeat;
+      var(--service-hero-image) var(--service-hero-position,center) / cover no-repeat;
   }
 
   .privacy-hero-logo{
@@ -2475,4 +2475,9 @@ textarea:focus-visible{
   :is(.home-page,.site-page) .site-header .main-nav .dropdown-content.dropdown-mega{position:static!important;transform:none;left:auto;right:auto;width:100%!important;min-width:0;max-height:none;margin:6px 0 0;padding:8px;box-shadow:none;flex-basis:100%}
   .dropdown-mega .dropdown-group{margin-bottom:8px}
   .dropdown-mega a{padding:10px 12px}
+}
+
+/* Portrait photo heroes: show the whole photo width on the right on desktop */
+@media(min-width:1081px){
+  .site-page .service-hero.service-hero--photo-right{background:linear-gradient(90deg,#0B2A4A 0%,#0B2A4A 46%,rgba(11,42,74,.55) 60%,rgba(11,42,74,.12) 80%),var(--service-hero-image) right 30% / 56% auto no-repeat,#0B2A4A}
 }
